@@ -112,14 +112,7 @@ Import Existing Maven Projects ->parent
 					</configuration>
 				</plugin>
 				
-				   <plugin>
-				    <groupId>org.apache.maven.plugins</groupId>
-				    <artifactId>maven-war-plugin</artifactId>
-				    <version>2.6</version>
-				    <configuration>
-				     <failOnMissingWebXml>false</failOnMissingWebXml>
-				    </configuration>
-				   </plugin>
+				   
 			</plugins>	
   </build>
 ```  
